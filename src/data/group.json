@@ -1,0 +1,61 @@
+{
+  "groupId": "group001",
+  "groupName": "Adventure Quest Team",
+
+  "members": [
+    {
+      "id": "user001",
+      "name": "ゆーく"
+    },
+    {
+      "id": "user002",
+      "name": "さいと"
+    },
+    {
+      "id": "user003",
+      "name": "だいちゃん"
+    }
+  ],
+
+  "usualPlaces": [
+    {
+      "id": "place001",
+      "name": "家",
+      "category": "home"
+    },
+    {
+      "id": "place002",
+      "name": "ボウリング場",
+      "category": "bowling"
+    }
+  ],
+
+  "usualActivities": [
+    {
+      "id": "activity001",
+      "name": "ゲーム",
+      "category": "game"
+    },
+    {
+      "id": "activity002",
+      "name": "ボウリング",
+      "category": "bowling"
+    }
+  ],
+
+  "usualBudget": {
+    "min": 0,
+    "max": 3000
+  },
+
+  "adventurePreferences": {
+    "wantsNewExperiences": true,
+    "avoidSameActivities": true,
+    "avoidSamePlaces": true
+  },
+
+  "defaultStartLocation": {
+    "name": "梅田駅",
+    "area": "大阪"
+  }
+}
